@@ -35,7 +35,7 @@ creating duplicates.
 4. Create the table by running `schema.sql` in MySQL.
 5. Open `main.ipynb` and run the cells in order.
 
-## Sample Output
+## MySQL queries and Output
 ![Step 1](assets/1.png)
 ![Step 2](assets/2.png)
 ![Step 3](assets/3.png)
